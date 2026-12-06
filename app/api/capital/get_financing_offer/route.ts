@@ -14,6 +14,14 @@ export async function GET() {
     }
 
     const connected_account = session.user.stripeAccountId;
+    if (!connected_account?.trim()) {
+      return new Response(
+        'No Stripe connected account is linked to this user',
+        {
+          status: 403,
+        }
+      );
+    }
 
     const overrideApiVersion =
       '2026-03-25.dahlia; capital_line_of_credit_preview=v1';

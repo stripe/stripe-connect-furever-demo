@@ -14,6 +14,14 @@ export async function POST(req: NextRequest) {
     }
 
     const connected_account = session.user.stripeAccountId;
+    if (!connected_account?.trim()) {
+      return new Response(
+        'No Stripe connected account is linked to this user',
+        {
+          status: 403,
+        }
+      );
+    }
 
     const state = (await req.json())['offerState'] || 'delivered';
 
