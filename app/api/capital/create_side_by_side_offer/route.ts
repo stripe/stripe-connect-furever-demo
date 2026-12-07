@@ -14,6 +14,14 @@ export async function POST(req: NextRequest) {
     }
 
     const connected_account = session.user.stripeAccountId;
+    if (!connected_account?.trim()) {
+      return new Response(
+        'No Stripe connected account is linked to this user',
+        {
+          status: 403,
+        }
+      );
+    }
 
     await stripe.rawRequest('POST', '/v1/capital/financing_offers/test_mode', {
       max_premium_amount: 10000_00,
