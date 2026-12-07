@@ -1207,10 +1207,10 @@
   resolved "https://registry.npmjs.org/@rushstack/eslint-patch/-/eslint-patch-1.10.3.tgz"
   integrity sha512-qC/xYId4NMebE6w/V33Fh9gWxLgURiNYgVNObbJl2LZv0GUUItCcCqC5axQSwRaAgaxl2mELq1rMzlswaQ0Zxg==
 
-"@stripe/connect-js@3.4.11-preview.0":
-  version "3.4.11-preview.0"
-  resolved "https://registry.npmjs.org/@stripe/connect-js/-/connect-js-3.4.11-preview.0.tgz#2bb2989573707fbdfbf58b12b8532c9971db9a86"
-  integrity sha512-zBjRun6tnbCwbfQqStmRl9C4G1hkjmhJJJEwNGyJYEKJ+9yJ5LWpW0bjizQtv+DmaH4qPJHskMDo+hwpnufxQw==
+"@stripe/connect-js@3.4.12-preview.0":
+  version "3.4.12-preview.0"
+  resolved "https://registry.yarnpkg.com/@stripe/connect-js/-/connect-js-3.4.12-preview.0.tgz#5824975e873af2afe03796e57c49b0b1d2af37e0"
+  integrity sha512-rLbkTlPI01FDy3PJ72h2K1nLznfXYnp/n75b7kdtvAmrC+tYsEtIjG6YGlAbrIMQapTsypJoiu1YHQ3ge2ybSg==
 
 "@stripe/react-connect-js@3.4.12-preview.0":
   version "3.4.12-preview.0"
